@@ -153,7 +153,7 @@ export default function ProfessionalTerms() {
         <Text style={styles.sectionText}>
           Professional inquiries:
           {'\n'}Email: brokers@appraisalonline.ai
-          {'\n'}Website: www.appraisalonline.com
+          {'\n'}Website: appraisalonline.ai
         </Text>
       </Card>
 

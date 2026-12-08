@@ -132,7 +132,7 @@ export default function PrivacyPolicy() {
         <Text style={styles.sectionText}>
           Questions about this Privacy Policy?
           {'\n'}Email: support@appraisalonline.com
-          {'\n'}Website: www.appraisalonline.com
+          {'\n'}Website: appraisalonline.ai
           {'\n'}
           {'\n'}We'll respond within 10 business days.
         </Text>
