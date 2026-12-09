@@ -131,7 +131,7 @@ export default function PrivacyPolicy() {
         <Text style={styles.sectionTitle}>11. Contact Us</Text>
         <Text style={styles.sectionText}>
           Questions about this Privacy Policy?
-          {'\n'}Email: support@appraisalonline.com
+          {'\n'}Email: support@appraisalonline.ai
           {'\n'}Website: appraisalonline.ai
           {'\n'}
           {'\n'}We'll respond within 10 business days.

@@ -121,12 +121,12 @@ export default function Partners() {
         </Text>
         <TouchableOpacity
           onPress={() =>
-            Linking.openURL('mailto:partnerships@appraisalonline.com')
+            Linking.openURL('mailto:partnerships@appraisalonline.ai')
           }
           style={styles.emailLink}
         >
           <Text style={styles.emailLinkText}>
-            partnerships@appraisalonline.com
+            partnerships@appraisalonline.ai
           </Text>
         </TouchableOpacity>
       </Card>
@@ -138,11 +138,11 @@ export default function Partners() {
         </Text>
         <TouchableOpacity
           onPress={() =>
-            Linking.openURL('mailto:affiliates@appraisalonline.com')
+            Linking.openURL('mailto:affiliates@appraisalonline.ai')
           }
           style={styles.emailLink}
         >
-          <Text style={styles.emailLinkText}>affiliates@appraisalonline.com</Text>
+          <Text style={styles.emailLinkText}>affiliates@appraisalonline.ai</Text>
         </TouchableOpacity>
       </Card>
 
@@ -153,11 +153,11 @@ export default function Partners() {
         </Text>
         <TouchableOpacity
           onPress={() =>
-            Linking.openURL('mailto:partners@appraisalonline.com')
+            Linking.openURL('mailto:partners@appraisalonline.ai')
           }
           style={styles.emailLink}
         >
-          <Text style={styles.emailLinkText}>partners@appraisalonline.com</Text>
+          <Text style={styles.emailLinkText}>partners@appraisalonline.ai</Text>
         </TouchableOpacity>
       </Card>
 
@@ -166,7 +166,7 @@ export default function Partners() {
         <Button
           title="Join Our Network"
           size="large"
-          onPress={() => Linking.openURL('https://appraisalonline.com/partners')}
+          onPress={() => Linking.openURL('https://appraisalonline.ai/partners')}
           style={{ marginBottom: 12 }}
         />
         <Button
@@ -174,7 +174,7 @@ export default function Partners() {
           variant="outline"
           size="large"
           onPress={() =>
-            Linking.openURL('https://appraisalonline.com/become-partner')
+            Linking.openURL('https://appraisalonline.ai/become-partner')
           }
         />
       </View>

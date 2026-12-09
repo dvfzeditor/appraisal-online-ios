@@ -37,7 +37,7 @@ app.use(cors({
   // localhost port in development. Production stays locked to MOBILE_URL.
   origin: process.env.NODE_ENV === 'development'
     ? /^http:\/\/localhost:\d+$/
-    : [process.env.MOBILE_URL || 'https://appraisalonline.com'],
+    : [process.env.MOBILE_URL || 'https://appraisalonline.ai'],
   credentials: true,
 }));
 

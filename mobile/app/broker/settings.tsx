@@ -407,7 +407,7 @@ export default function BrokerSettings() {
         {profile?.kyc_status === 'rejected' && (
           <Text style={styles.kycDetail}>
             {profile.kyc_rejection_reason || 'Your submitted documents could not be verified.'}{' '}
-            Contact support@appraisalonline.com to resubmit.
+            Contact support@appraisalonline.ai to resubmit.
           </Text>
         )}
       </Card>

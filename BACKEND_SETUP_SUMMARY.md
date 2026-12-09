@@ -157,7 +157,7 @@ STRIPE_WEBHOOK_SECRET=whsec_test_...
 **Postmark** (Get from Postmark Dashboard):
 ```
 POSTMARK_API_KEY=00000000-0000-0000-0000-000000000000
-POSTMARK_FROM_EMAIL=noreply@appraisalonline.com
+POSTMARK_FROM_EMAIL=noreply@appraisalonline.ai
 ```
 
 **JWT** (Generate new):

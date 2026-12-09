@@ -47,5 +47,5 @@ services:
       - key: MOBILE_URL
         sync: false
         # The production app's real URL/domain, used to lock down CORS.
-        # A placeholder is fine at first (e.g. https://appraisalonline.com)
+        # A placeholder is fine at first (e.g. https://appraisalonline.ai)
         # and can be corrected once you have a real one.

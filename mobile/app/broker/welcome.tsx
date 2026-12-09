@@ -161,7 +161,7 @@ export default function Welcome() {
       <Card variant="default" style={styles.supportCard}>
         <Text style={styles.supportTitle}>Need Help?</Text>
         <Text style={styles.supportText}>
-          Our support team is here to help. Email us at support@appraisalonline.com or tap the help icon in your dashboard.
+          Our support team is here to help. Email us at support@appraisalonline.ai or tap the help icon in your dashboard.
         </Text>
       </Card>
 

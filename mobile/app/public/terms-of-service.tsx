@@ -129,7 +129,7 @@ export default function TermsOfService() {
         <Text style={styles.sectionTitle}>13. Contact</Text>
         <Text style={styles.sectionText}>
           If you have any questions about these Terms, please contact:
-          {'\n'}Email: support@appraisalonline.com
+          {'\n'}Email: support@appraisalonline.ai
           {'\n'}Website: appraisalonline.ai
         </Text>
       </Card>

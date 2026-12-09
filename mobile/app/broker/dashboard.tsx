@@ -270,7 +270,7 @@ export default function BrokerDashboard() {
             {brokerProfile.kyc_rejection_reason || 'Your submitted documents could not be verified.'}
           </Text>
           <Text style={styles.kycAlertHelp}>
-            Contact support@appraisalonline.com to resubmit your documents.
+            Contact support@appraisalonline.ai to resubmit your documents.
           </Text>
         </Card>
       )}
@@ -466,7 +466,7 @@ export default function BrokerDashboard() {
       <Card variant="default" style={styles.supportCard}>
         <Text style={styles.supportTitle}>Need Help?</Text>
         <Text style={styles.supportText}>
-          Email support@appraisalonline.com or tap the help icon anytime
+          Email support@appraisalonline.ai or tap the help icon anytime
         </Text>
       </Card>
 

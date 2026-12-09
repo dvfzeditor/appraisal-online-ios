@@ -271,7 +271,7 @@ export default function ConsumerAccount() {
       <Card variant="outlined" style={styles.supportCard}>
         <Text style={styles.supportTitle}>Need Help?</Text>
         <Text style={styles.supportText}>
-          Have questions about your valuations or professional contacts? Email us at support@appraisalonline.com
+          Have questions about your valuations or professional contacts? Email us at support@appraisalonline.ai
         </Text>
       </Card>
 

@@ -37,13 +37,13 @@ export async function sendBrokerWelcomeEmail(
       <h2>Refund Window</h2>
       <p>You have ${refundDays} days to request a refund if you're not satisfied.</p>
 
-      <p><a href="https://appraisalonline.com">Log in to your account</a></p>
+      <p><a href="https://appraisalonline.ai">Log in to your account</a></p>
 
-      <p>Questions? Contact support@appraisalonline.com</p>
+      <p>Questions? Contact support@appraisalonline.ai</p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: brokerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -101,13 +101,13 @@ export async function sendConsumerConfirmationEmail(
         <li>Generate up to 3 free reports per month</li>
       </ul>
 
-      <p><a href="https://appraisalonline.com/app">View Your Report</a></p>
+      <p><a href="https://appraisalonline.ai/app">View Your Report</a></p>
 
-      <p>Questions? Contact support@appraisalonline.com</p>
+      <p>Questions? Contact support@appraisalonline.ai</p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: consumerEmail,
       Bcc: 'support@appraisalonline.ai',
       Subject: subject,
@@ -166,13 +166,13 @@ export async function sendBrokerLeadNotification(
         <li><strong>Contact:</strong> ${consumerEmail}</li>
       </ul>
 
-      <p><a href="https://appraisalonline.com/dashboard">View All Leads</a></p>
+      <p><a href="https://appraisalonline.ai/dashboard">View All Leads</a></p>
 
       <p>This lead was generated because the homeowner opted in to connect with professionals.</p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: brokerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -221,11 +221,11 @@ export async function sendWeeklyDigest(
       <p>Here are the leads generated this week:</p>
       <ul>${leadsList}</ul>
 
-      <p><a href="https://appraisalonline.com/dashboard">View All Leads</a></p>
+      <p><a href="https://appraisalonline.ai/dashboard">View All Leads</a></p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: brokerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -290,11 +290,11 @@ export async function sendBrokerInviteEmail(
         ${priceRange ? `<li><strong>Estimated range:</strong> ${priceRange}</li>` : ''}
       </ul>
       <p>Tap "I Want This Lead" in your app to see their full contact details.</p>
-      <p><a href="https://appraisalonline.com/broker/lead-inbox">Open Your Leads</a></p>
+      <p><a href="https://appraisalonline.ai/broker/lead-inbox">Open Your Leads</a></p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: brokerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -329,11 +329,11 @@ export async function sendBrokerMissedLeadEmail(
       <p>Hi ${brokerName},</p>
       <p>The ${payload.property_type || 'property'}${location} lead you were invited to has already connected
       with enough professionals. There's nothing more to do here.</p>
-      <p><a href="https://appraisalonline.com/broker/lead-inbox">Check your inbox for new leads</a></p>
+      <p><a href="https://appraisalonline.ai/broker/lead-inbox">Check your inbox for new leads</a></p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: brokerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -376,7 +376,7 @@ export async function sendBrokerStopContactEmail(
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: brokerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -411,11 +411,11 @@ export async function sendConsumerCheckInEmail(
       <strong>${payload.property_address || 'your property'}</strong>, and nobody has reached out yet.</p>
       <p>We're still trying more professionals in the background. If you'd rather not wait, you can cancel the
       request anytime from your account.</p>
-      <p><a href="https://appraisalonline.com/app/consumer/settings">Manage This Request</a></p>
+      <p><a href="https://appraisalonline.ai/app/consumer/settings">Manage This Request</a></p>
     `;
 
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: consumerEmail,
       Subject: subject,
       HtmlBody: htmlBody,
@@ -443,7 +443,7 @@ export async function sendEmail(
 ) {
   try {
     await client.sendEmail({
-      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.com',
+      From: process.env.POSTMARK_FROM_EMAIL || 'noreply@appraisalonline.ai',
       To: to,
       Subject: subject,
       HtmlBody: htmlBody,

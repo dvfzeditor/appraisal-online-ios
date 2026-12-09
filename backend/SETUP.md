@@ -84,7 +84,7 @@ STRIPE_WEBHOOK_SECRET=whsec_test_...
 
 ```env
 POSTMARK_API_KEY=00000000-0000-0000-0000-000000000000
-POSTMARK_FROM_EMAIL=noreply@appraisalonline.com
+POSTMARK_FROM_EMAIL=noreply@appraisalonline.ai
 ```
 
 **Configure Bounce Webhook**:

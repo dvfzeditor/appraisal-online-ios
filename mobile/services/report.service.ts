@@ -111,7 +111,7 @@ export const reportService = {
       // Called directly from the client on every platform, including web.
       // EXPO_PUBLIC_GOOGLE_GEMINI_API_KEY_WEB (see the const above) is meant
       // to be restricted by HTTP referrer in Google Cloud Console
-      // (appraisalonline.com/* + localhost for dev) rather than proxied
+      // (appraisalonline.ai/* + localhost for dev) rather than proxied
       // through a backend — the Generative Language API supports direct
       // browser calls (it sends the CORS headers for it, unlike the Places
       // REST API — see placesWeb.service.ts's header comment for why that

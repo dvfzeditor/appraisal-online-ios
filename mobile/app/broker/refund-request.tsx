@@ -130,7 +130,7 @@ export default function RefundRequest() {
         <Card variant="default" style={styles.helpCard}>
           <Text style={styles.helpTitle}>Need Help?</Text>
           <Text style={styles.helpText}>
-            If you have questions about your membership, please contact our support team at support@appraisalonline.com
+            If you have questions about your membership, please contact our support team at support@appraisalonline.ai
           </Text>
         </Card>
 
